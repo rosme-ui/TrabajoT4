@@ -1,0 +1,11 @@
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\bin\Debug\ejercicioT4.exe.config
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\bin\Debug\ejercicioT4.exe
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\bin\Debug\ejercicioT4.pdb
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.csproj.AssemblyReference.cache
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.Form1.resources
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.Properties.Resources.resources
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.csproj.GenerateResource.cache
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.csproj.CoreCompileInputs.cache
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.exe
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.pdb
+C:\Users\Rosmery\Desktop\trabajoT4\ejercicioT4\ejercicioT4\obj\Debug\ejercicioT4.exe.config
